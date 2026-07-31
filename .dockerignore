@@ -1,0 +1,47 @@
+# Dataset folder (do not upload to GitHub)
+dataset/
+dataset/**
+
+# Model files
+*.h5
+*.keras
+*.pb
+saved_model/
+
+# Output images (generated during runtime)
+sample_images.png
+confusion_matrix.png
+accuracy_vs_epoch.png
+loss_vs_epoch.png
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+venv/
+env/
+.venv/
+.env/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Git
+.git/
+.gitignore
