@@ -106,5 +106,7 @@ Total Parameters: ~3,304,769
 The CNN model successfully classifies cat and dog images with good accuracy. Convolution layers extract spatial features like edges and textures, while pooling layers reduce dimensions and computational cost. CNN has a clear advantage over ANN for image classification because it preserves spatial relationships between pixels. However, CNN requires large labeled datasets and significant computational resources for training.
 
 ## Author
-
-AI/ML Assignment 9 - Image Classification using CNN
+- Name: Tarun Kandwal
+- Reg. No.: 23BCE11789
+- Application No.: IN26010732
+- Batch No.: 2B
